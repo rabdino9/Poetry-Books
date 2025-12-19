@@ -1,3 +1,18 @@
 {
-  "test": "ok"
+  "app_title": "مولوي حاجي احمد ملاح",
+  "language": "sd",
+  "books": [
+    {
+      "id": "diwan",
+      "title": "ديوان مولوي حاجي احمد ملاح",
+      "icon_url": "https://raw.githubusercontent.com/USERNAME/REPO/main/icons/diwan.png",
+      "json_url": "https://raw.githubusercontent.com/USERNAME/REPO/main/data/diwan_ahmed_mallah.json"
+    },
+    {
+      "id": "kafi",
+      "title": "ڪافي",
+      "icon_url": "https://raw.githubusercontent.com/USERNAME/REPO/main/icons/kafi.png",
+      "json_url": "https://raw.githubusercontent.com/USERNAME/REPO/main/data/kafi.json"
+    }
+  ]
 }
